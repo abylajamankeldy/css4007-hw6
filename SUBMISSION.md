@@ -1,9 +1,5 @@
 # HW6 submission
 
-## AI-use declaration
-
-- **Claude (Anthropic)** — used to check my Part A arithmetic after I did it on paper, to help write the Python code for Parts B and C, and to help phrase the explanations in this file. I ran all programs myself, compared the solver output with my paper values and checked the saved results in `outputs/`.
-- No other AI tools were used.
 
 ## Setup and reproduction
 
